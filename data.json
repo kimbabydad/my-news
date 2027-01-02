@@ -1,93 +1,93 @@
 {
-  "generated_at": "2027-01-01 05:06:05",
+  "generated_at": "2027-01-02 04:38:56",
   "categories": {
     "hot": {
       "name": "影视",
       "icon": "🎬",
       "items": [
         {
-          "title": "感受家国同心的最美画卷",
-          "url": "https://m.baidu.com/s?word=%E6%84%9F%E5%8F%97%E5%AE%B6%E5%9B%BD%E5%90%8C%E5%BF%83%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7&sa=fyb_news",
+          "title": "联接中外、沟通世界 讲好中国故事",
+          "url": "https://m.baidu.com/s?word=%E8%81%94%E6%8E%A5%E4%B8%AD%E5%A4%96%E3%80%81%E6%B2%9F%E9%80%9A%E4%B8%96%E7%95%8C+%E8%AE%B2%E5%A5%BD%E4%B8%AD%E5%9B%BD%E6%95%85%E4%BA%8B&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": ""
         },
         {
-          "title": "天安门广场新年升旗仪式",
-          "url": "https://m.baidu.com/s?word=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA%E6%96%B0%E5%B9%B4%E5%8D%87%E6%97%97%E4%BB%AA%E5%BC%8F&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "3"
-        },
-        {
-          "title": "129万抗癌针进医保 降价超100万",
-          "url": "https://m.baidu.com/s?word=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "0"
-        },
-        {
-          "title": "新年贺词金句来了",
-          "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "0"
-        },
-        {
-          "title": "六大跨年晚会收视出炉",
-          "url": "https://m.baidu.com/s?word=%E5%85%AD%E5%A4%A7%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%94%B6%E8%A7%86%E5%87%BA%E7%82%89&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "0"
-        },
-        {
-          "title": "中方：坚决反对美汽车法案 将反制",
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news",
+          "title": "以媒称评估认为伊朗最高领袖遇袭身亡",
+          "url": "https://m.baidu.com/s?word=%E4%BB%A5%E5%AA%92%E7%A7%B0%E8%AF%84%E4%BC%B0%E8%AE%A4%E4%B8%BA%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "1"
         },
         {
-          "title": "44.9元洗两件羽绒服 坑惨了年轻人",
-          "url": "https://m.baidu.com/s?word=44.9%E5%85%83%E6%B4%97%E4%B8%A4%E4%BB%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E5%9D%91%E6%83%A8%E4%BA%86%E5%B9%B4%E8%BD%BB%E4%BA%BA&sa=fyb_news",
+          "title": "俄罗斯民众不畏严寒观看中国烟花",
+          "url": "https://m.baidu.com/s?word=%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97%E4%B8%8D%E7%95%8F%E4%B8%A5%E5%AF%92%E8%A7%82%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8A%B1&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "马斯克新年第一炸 Grok 5发布",
-          "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E6%96%B0%E5%B9%B4%E7%AC%AC%E4%B8%80%E7%82%B8+Grok+5%E5%8F%91%E5%B8%83&sa=fyb_news",
+          "title": "迎新文旅热力全开",
+          "url": "https://m.baidu.com/s?word=%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "跨年夜游本昌账号突然更新 网友刷屏",
-          "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%B8%B8%E6%9C%AC%E6%98%8C%E8%B4%A6%E5%8F%B7%E7%AA%81%E7%84%B6%E6%9B%B4%E6%96%B0+%E7%BD%91%E5%8F%8B%E5%88%B7%E5%B1%8F&sa=fyb_news",
+          "title": "直击美以对伊朗联合军事行动",
+          "url": "https://m.baidu.com/s?word=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E8%81%94%E5%90%88%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "“把身边人牵紧一点”",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%8A%8A%E8%BA%AB%E8%BE%B9%E4%BA%BA%E7%89%B5%E7%B4%A7%E4%B8%80%E7%82%B9%E2%80%9D&sa=fyb_news",
+          "title": "车厘子为啥变难吃了",
+          "url": "https://m.baidu.com/s?word=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
-          "hot": "1"
+          "hot": "0"
         },
         {
-          "title": "亦风再谈当年遭遇盗猎者：我没有逃跑",
-          "url": "https://m.baidu.com/s?word=%E4%BA%A6%E9%A3%8E%E5%86%8D%E8%B0%88%E5%BD%93%E5%B9%B4%E9%81%AD%E9%81%87%E7%9B%97%E7%8C%8E%E8%80%85%EF%BC%9A%E6%88%91%E6%B2%A1%E6%9C%89%E9%80%83%E8%B7%91&sa=fyb_news",
+          "title": "美军公布向伊朗投放“炸弹之母”画面",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%86%9B%E5%85%AC%E5%B8%83%E5%90%91%E4%BC%8A%E6%9C%97%E6%8A%95%E6%94%BE%E2%80%9C%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%94%BB%E9%9D%A2&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "0"
+        },
+        {
+          "title": "国补退出后部分手机降价千元",
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "0"
+        },
+        {
+          "title": "贾玲 如果把我换成马丽呢",
+          "url": "https://m.baidu.com/s?word=%E8%B4%BE%E7%8E%B2+%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "0"
+        },
+        {
+          "title": "跨年夜1.5万一晚的酒店都被订光了",
+          "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E5%A4%9C1.5%E4%B8%87%E4%B8%80%E6%99%9A%E7%9A%84%E9%85%92%E5%BA%97%E9%83%BD%E8%A2%AB%E8%AE%A2%E5%85%89%E4%BA%86&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "0"
+        },
+        {
+          "title": "微醺的姐 自信的超 憋笑的妹",
+          "url": "https://m.baidu.com/s?word=%E5%BE%AE%E9%86%BA%E7%9A%84%E5%A7%90+%E8%87%AA%E4%BF%A1%E7%9A%84%E8%B6%85+%E6%86%8B%E7%AC%91%E7%9A%84%E5%A6%B9&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
@@ -102,148 +102,148 @@
           "hot": "0"
         },
         {
-          "title": "县委书记的爱好别让全县买单",
-          "url": "https://m.baidu.com/s?word=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "1"
-        },
-        {
-          "title": "特斯拉第三代人形机器人震撼亮相",
-          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%96%AF%E6%8B%89%E7%AC%AC%E4%B8%89%E4%BB%A3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%9C%87%E6%92%BC%E4%BA%AE%E7%9B%B8&sa=fyb_news",
+          "title": "美国以色列再袭伊朗 为何是现在",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "被橘子海日出治愈了",
-          "url": "https://m.baidu.com/s?word=%E8%A2%AB%E6%A9%98%E5%AD%90%E6%B5%B7%E6%97%A5%E5%87%BA%E6%B2%BB%E6%84%88%E4%BA%86&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "1"
-        },
-        {
-          "title": "3.5亿台iPhone有危险？研究人员警告",
-          "url": "https://m.baidu.com/s?word=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "1"
-        },
-        {
-          "title": "车厘子自由了但不好吃了",
-          "url": "https://m.baidu.com/s?word=%E8%BD%A6%E5%8E%98%E5%AD%90%E8%87%AA%E7%94%B1%E4%BA%86%E4%BD%86%E4%B8%8D%E5%A5%BD%E5%90%83%E4%BA%86&sa=fyb_news",
+          "title": "伊朗前最高安全官员遇袭身亡",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%89%8D%E6%9C%80%E9%AB%98%E5%AE%89%E5%85%A8%E5%AE%98%E5%91%98%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "毛阿敏刘欢三十年跨时空合唱",
-          "url": "https://m.baidu.com/s?word=%E6%AF%9B%E9%98%BF%E6%95%8F%E5%88%98%E6%AC%A2%E4%B8%89%E5%8D%81%E5%B9%B4%E8%B7%A8%E6%97%B6%E7%A9%BA%E5%90%88%E5%94%B1&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "0"
-        },
-        {
-          "title": "邓超回应“舞台疯了”",
-          "url": "https://m.baidu.com/s?word=%E9%82%93%E8%B6%85%E5%9B%9E%E5%BA%94%E2%80%9C%E8%88%9E%E5%8F%B0%E7%96%AF%E4%BA%86%E2%80%9D&sa=fyb_news",
+          "title": "美军对伊朗使用“炸弹之母”",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%86%9B%E5%AF%B9%E4%BC%8A%E6%9C%97%E4%BD%BF%E7%94%A8%E2%80%9C%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D%E2%80%9D&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "3"
         },
         {
-          "title": "多家车企公布2026年全年交付量",
-          "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%AE%B6%E8%BD%A6%E4%BC%81%E5%85%AC%E5%B8%832026%E5%B9%B4%E5%85%A8%E5%B9%B4%E4%BA%A4%E4%BB%98%E9%87%8F&sa=fyb_news",
+          "title": "王钰栋计划租借加盟丹超中日德兰",
+          "url": "https://m.baidu.com/s?word=%E7%8E%8B%E9%92%B0%E6%A0%8B%E8%AE%A1%E5%88%92%E7%A7%9F%E5%80%9F%E5%8A%A0%E7%9B%9F%E4%B8%B9%E8%B6%85%E4%B8%AD%E6%97%A5%E5%BE%B7%E5%85%B0&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "这是2027第一天的中国",
-          "url": "https://m.baidu.com/s?word=%E8%BF%99%E6%98%AF2027%E7%AC%AC%E4%B8%80%E5%A4%A9%E7%9A%84%E4%B8%AD%E5%9B%BD&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "3"
-        },
-        {
-          "title": "法院裁定：恒大地产集团破产",
-          "url": "https://m.baidu.com/s?word=%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%EF%BC%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7&sa=fyb_news",
+          "title": "美军战机从航母上起飞 空袭伊朗",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%86%9B%E6%88%98%E6%9C%BA%E4%BB%8E%E8%88%AA%E6%AF%8D%E4%B8%8A%E8%B5%B7%E9%A3%9E+%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%9C%97&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "被税务部门点名催税的潘张欣现身了",
-          "url": "https://m.baidu.com/s?word=%E8%A2%AB%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E7%82%B9%E5%90%8D%E5%82%AC%E7%A8%8E%E7%9A%84%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%8E%B0%E8%BA%AB%E4%BA%86&sa=fyb_news",
+          "title": "伊朗发动猛烈反击",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E7%8C%9B%E7%83%88%E5%8F%8D%E5%87%BB&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "1"
         },
         {
-          "title": "游客零下20多度穿艾莎裙拍照",
-          "url": "https://m.baidu.com/s?word=%E6%B8%B8%E5%AE%A2%E9%9B%B6%E4%B8%8B20%E5%A4%9A%E5%BA%A6%E7%A9%BF%E8%89%BE%E8%8E%8E%E8%A3%99%E6%8B%8D%E7%85%A7&sa=fyb_news",
+          "title": "跨年寒潮影响收尾 多地气温止跌回升",
+          "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E5%AF%92%E6%BD%AE%E5%BD%B1%E5%93%8D%E6%94%B6%E5%B0%BE+%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E6%AD%A2%E8%B7%8C%E5%9B%9E%E5%8D%87&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "张雨霏晒男友背影照",
-          "url": "https://m.baidu.com/s?word=%E5%BC%A0%E9%9B%A8%E9%9C%8F%E6%99%92%E7%94%B7%E5%8F%8B%E8%83%8C%E5%BD%B1%E7%85%A7&sa=fyb_news",
+          "title": "伊朗称摧毁以色列国防部建筑",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E7%A7%B0%E6%91%A7%E6%AF%81%E4%BB%A5%E8%89%B2%E5%88%97%E5%9B%BD%E9%98%B2%E9%83%A8%E5%BB%BA%E7%AD%91&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "董宇辉演唱《亲爱的你啊》",
-          "url": "https://m.baidu.com/s?word=%E8%91%A3%E5%AE%87%E8%BE%89%E6%BC%94%E5%94%B1%E3%80%8A%E4%BA%B2%E7%88%B1%E7%9A%84%E4%BD%A0%E5%95%8A%E3%80%8B&sa=fyb_news",
+          "title": "国补没了 手机为何反而降价",
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E8%A1%A5%E6%B2%A1%E4%BA%86+%E6%89%8B%E6%9C%BA%E4%B8%BA%E4%BD%95%E5%8F%8D%E8%80%8C%E9%99%8D%E4%BB%B7&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "跨年晚会全是亮点",
-          "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E5%85%A8%E6%98%AF%E4%BA%AE%E7%82%B9&sa=fyb_news",
+          "title": "伊朗向以色列发射超30枚弹道导弹",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%90%91%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%91%E5%B0%84%E8%B6%8530%E6%9E%9A%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "0"
         },
         {
-          "title": "香港最大规模跨年烟花秀",
-          "url": "https://m.baidu.com/s?word=%E9%A6%99%E6%B8%AF%E6%9C%80%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B7%A8%E5%B9%B4%E7%83%9F%E8%8A%B1%E7%A7%80&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "0"
-        },
-        {
-          "title": "国防部批日本大学生集体参拜靖国神社",
-          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E9%98%B2%E9%83%A8%E6%89%B9%E6%97%A5%E6%9C%AC%E5%A4%A7%E5%AD%A6%E7%94%9F%E9%9B%86%E4%BD%93%E5%8F%82%E6%8B%9C%E9%9D%96%E5%9B%BD%E7%A5%9E%E7%A4%BE&sa=fyb_news",
-          "summary": "",
-          "source": "百度热搜",
-          "time": "",
-          "hot": "0"
-        },
-        {
-          "title": "吴宜泽因身体不适退赛",
-          "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%E5%9B%A0%E8%BA%AB%E4%BD%93%E4%B8%8D%E9%80%82%E9%80%80%E8%B5%9B&sa=fyb_news",
+          "title": "特朗普宣称打击伊朗“十分成功”",
+          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E7%A7%B0%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97%E2%80%9C%E5%8D%81%E5%88%86%E6%88%90%E5%8A%9F%E2%80%9D&sa=fyb_news",
           "summary": "",
           "source": "百度热搜",
           "time": "",
           "hot": "3"
+        },
+        {
+          "title": "伊朗最高领袖位于马什哈德的地堡遭袭",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E4%BD%8D%E4%BA%8E%E9%A9%AC%E4%BB%80%E5%93%88%E5%BE%B7%E7%9A%84%E5%9C%B0%E5%A0%A1%E9%81%AD%E8%A2%AD&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "0"
+        },
+        {
+          "title": "《爸爸去哪儿》杨阳洋官宣恋情",
+          "url": "https://m.baidu.com/s?word=%E3%80%8A%E7%88%B8%E7%88%B8%E5%8E%BB%E5%93%AA%E5%84%BF%E3%80%8B%E6%9D%A8%E9%98%B3%E6%B4%8B%E5%AE%98%E5%AE%A3%E6%81%8B%E6%83%85&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "0"
+        },
+        {
+          "title": "伊朗议长称将对敌人实施毁灭性打击",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E8%AE%AE%E9%95%BF%E7%A7%B0%E5%B0%86%E5%AF%B9%E6%95%8C%E4%BA%BA%E5%AE%9E%E6%96%BD%E6%AF%81%E7%81%AD%E6%80%A7%E6%89%93%E5%87%BB&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "1"
+        },
+        {
+          "title": "“战争又开始了”",
+          "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%98%E4%BA%89%E5%8F%88%E5%BC%80%E5%A7%8B%E4%BA%86%E2%80%9D&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "1"
+        },
+        {
+          "title": "伊朗最高国家安全委员会副秘书身亡",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E5%A7%94%E5%91%98%E4%BC%9A%E5%89%AF%E7%A7%98%E4%B9%A6%E8%BA%AB%E4%BA%A1&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "1"
+        },
+        {
+          "title": "美军两艘航母对伊朗开展军事行动",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%86%9B%E4%B8%A4%E8%89%98%E8%88%AA%E6%AF%8D%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%BC%80%E5%B1%95%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "1"
+        },
+        {
+          "title": "他们的跨年演讲 都在劝普通人别焦虑",
+          "url": "https://m.baidu.com/s?word=%E4%BB%96%E4%BB%AC%E7%9A%84%E8%B7%A8%E5%B9%B4%E6%BC%94%E8%AE%B2+%E9%83%BD%E5%9C%A8%E5%8A%9D%E6%99%AE%E9%80%9A%E4%BA%BA%E5%88%AB%E7%84%A6%E8%99%91&sa=fyb_news",
+          "summary": "",
+          "source": "百度热搜",
+          "time": "",
+          "hot": "0"
         }
       ]
     },
@@ -252,203 +252,203 @@
       "icon": "🎬",
       "items": [
         {
-          "title": "2999 → 2369 元：苹果 Apple Watch S12 手表京东自营再补 3 天",
-          "url": "https://www.ithome.com/1/050/739.htm",
-          "summary": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。今日京东自营再续补 3 天，各款低至：京东 Apple Watch Series 12GPS 款 42 毫米国补后 2369 元领 350 元券京东 Ap...",
+          "title": "#畅聊# 2027 绝不鸽，做不到是狗 [拳头][笑哭]",
+          "url": "https://www.ithome.com/1/050/933.htm",
+          "summary": "原文地址：《刺客的动态》。",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 04:59:15 GMT",
+          "time": "Sat, 02 Jan 2027 04:31:42 GMT",
           "hot": ""
         },
         {
-          "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
-          "url": "https://www.ithome.com/1/050/738.htm",
-          "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3）的首段实机演示视频，其拧螺栓的手部动作引发刷屏热议，被网友称为“最像人类的机械手”。在 2 月 39 秒的视频中，...",
+          "title": "北汽集团 2026 年自主品牌销量超 117 万辆，乘用车超 47 万辆同比增长 16.4%",
+          "url": "https://www.ithome.com/1/050/932.htm",
+          "summary": "IT之家 1 月 2 日消息，北汽集团今日宣布，北汽集团 2026 年自主品牌（IT之家注：享界、北汽极狐、北京越野、北汽福田、北京重卡）销量超 117 万辆，占比超过七成。自主乘用车最高单月逼近 8 万辆，全年销量超 47 万辆同比增长 16.4%，跑赢大盘近 30 个百分点。自主商用车全年销量超 70 万辆，...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 04:57:46 GMT",
+          "time": "Sat, 02 Jan 2027 04:31:25 GMT",
           "hot": ""
         },
         {
-          "title": "极氪 2026 年全球交付汽车超 38 万辆，同比增长 70.4%",
-          "url": "https://www.ithome.com/1/050/737.htm",
-          "summary": "IT之家 1 月 1 日消息，极氪今日官宣，2026 年全球交付汽车 381,927 辆，同比增长 70.4%。极氪 2026 全年海外销量超 12 万辆，同比增长超 360%；极氪 9X 已进入中东、欧洲。综合IT之家此前报道，2026 年 12 月 8 日，极氪宣布全球累计交付突破 100 万辆，用时 5 年...",
+          "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
+          "url": "https://www.ithome.com/1/050/931.htm",
+          "summary": "IT之家 1 月 2 日消息，央视新闻今日首次公开了龙芯 3B6600，用十几纳米工艺做到了英特尔、AMD 七纳米到三纳米芯片的性能，生产设备绝大多数是国产。据龙芯中科技术股份有限公司董事长胡伟武介绍，这个芯片实际上是代表了我们国家到现在为止，集成电路连设计到生产完全自主的最高水平。我们也坚持自主研发，然后又经过...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 04:55:56 GMT",
+          "time": "Sat, 02 Jan 2027 04:05:36 GMT",
           "hot": ""
         },
         {
-          "title": "蔚来公司 2026 年 12 月交付新车 35,581 台，全年交付 404,451 台创历史新高",
-          "url": "https://www.ithome.com/1/050/736.htm",
-          "summary": "IT之家 1 月 1 日消息，蔚来今天（1 日）午间公布了 2026 年 12 月及全年的交付情况：当月交付新车 35,581 台。其中，蔚来品牌交付 17,280 台；乐道品牌交付新车 7,401 台；firefly 萤火虫品牌交付新车 10,900 台，同比增长 53.9%，连续四个月创历史新高。2026 年...",
+          "title": "线上业务被迫停摆、10 亿澳元销售额飞了！澳超市巨头伍尔沃思公布网络攻击损失",
+          "url": "https://www.ithome.com/1/050/930.htm",
+          "summary": "IT之家 1 月 2 日消息，据英国 BBC 报道，澳大利亚零售巨头伍尔沃思披露，受网络攻击影响，旗下线上业务被迫停摆，去年 12 月损失高达 10 亿澳元（IT之家注：现汇率约合 43.21 亿元人民币）。同年 12 月初，澳大利亚最大连锁超市伍尔沃思宣布，存有 1400 万名客户信息的数据库遭黑客入侵。几天后...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 04:51:37 GMT",
+          "time": "Sat, 02 Jan 2027 03:59:14 GMT",
           "hot": ""
         },
         {
-          "title": "铁路 12306 优化候补购票，新增夜间兑现、预填转候补等四项功能",
-          "url": "https://www.ithome.com/1/050/734.htm",
-          "summary": "IT之家 1 月 1 日消息，中国铁路公众号今天（1 日）午间发文宣布，近期，铁路 12306 系统优化了候补购票功能，新增“接受夜间兑现和通知”自主选项和“关联候补订单”“预填信息转候补”功能，调整候补订单“车次 + 日期”组合数量，进一步提升旅客购票体验。IT之家从公告获悉，近期，铁路部门深入分析候补购票运行...",
+          "title": "从国外系统到国产自研，中国航信自主可控离港平台在北京首都机场启用",
+          "url": "https://www.ithome.com/1/050/929.htm",
+          "summary": "IT之家 1 月 2 日消息，据中国民航报，2027 年 1 月 1 日零时，中国航信配合北京首都国际机场将全部 40 家国内、地区及国际航空公司使用的离港平台从原国外系统平稳切换至中国航信自主研发的国产化 ASCII 离港平台。整个切换过程平稳有序，系统运行稳定，航班保障正常，旅客出行无感。IT之家注：离港系统...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 04:17:45 GMT",
+          "time": "Sat, 02 Jan 2027 03:55:12 GMT",
           "hot": ""
         },
         {
-          "title": "天钡 AI 迷你主机 NEX S 上市预售：192GB 内存 + 2TB 存储，39999 元",
-          "url": "https://www.ithome.com/1/050/732.htm",
-          "summary": "IT之家 1 月 1 日消息，天钡 (AOOSTAR) 现已启动 AI 迷你主机 NEX S 的预售。其基于非 \"PRO\" 的 AMD 锐龙 AI Max+ 495 处理器，配备 192GB LPDDR5X-8533 内存、2TB PCIe Gen4 存储，预售价 39,999 元。NEX S 三维 195×15...",
+          "title": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD",
+          "url": "https://www.ithome.com/1/050/890.htm",
+          "summary": "IT之家 1 月 2 日消息，《GTA：罪恶都市传奇（VCS）》迎来全新玩家自制模组 VCS Multiplayer，支持 2 至 6 名玩家在 PC 上联机通关全部剧情，还带回了曾经由 PSP 独占的 10 种多人模式。该模组仅适用于玩家自行移植的非官方 PC 版，首个版本也明确标注为测试版。《GTA：罪恶都市...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 04:15:45 GMT",
+          "time": "Sat, 02 Jan 2027 03:26:16 GMT",
           "hot": ""
         },
         {
-          "title": "2026 年全年及 12 月汽车销量 / 交付汇总：鸿蒙智行 47.6 万辆，深蓝汽车 34.7 万辆（实时更新）",
+          "title": "谷歌 Pixel 11 系列手机调价：最高涨 350 美元，仅两个版本维持原价",
+          "url": "https://www.ithome.com/1/050/889.htm",
+          "summary": "IT之家 1 月 2 日消息，据 Droid Life 于当地时间 1 月 1 日报道，谷歌上调了 Pixel 11 系列手机售价，除两个版本外，其他在售版本的价格都有显著上涨。IT之家附本次价格调整如下：机型与版本现价折合人民币约原价变动 Pixel 11 12GB+256GB899 美元6,005 元899 ...",
+          "source": "IT之家",
+          "time": "Sat, 02 Jan 2027 03:26:06 GMT",
+          "hot": ""
+        },
+        {
+          "title": "Steam 喜加一：深海动作冒险游戏《Deep Drift Signal Below》转付费前免费领",
+          "url": "https://www.ithome.com/1/050/888.htm",
+          "summary": "IT之家 1 月 2 日消息，独立游戏开发团队 Reed Games 宣布旗下 2D 像素风格深海动作冒险游戏《Deep Drift Signal Below》将于 2027 年 1 月 15 日由免费游戏转为付费游戏，定价为 2.99 美元（IT之家注：现汇率约合 20 元人民币）。开发团队表示，调整收费模式是...",
+          "source": "IT之家",
+          "time": "Sat, 02 Jan 2027 03:21:08 GMT",
+          "hot": ""
+        },
+        {
+          "title": "文石 Leaf5+ 电纸书新增“暮山紫”配色发售：Carta 1300 黑白墨水屏面板，1899 元",
+          "url": "https://www.ithome.com/1/050/887.htm",
+          "summary": "IT之家 1 月 2 日消息，文石 Leaf5+ 墨水屏电纸书新增的“暮山紫”配色目前已在京东发售，零售价 1899 元。京东 BOOX 文石 Leaf5+ 电子书暮山紫配色 1899 元直达链接Leaf5+ 整体厚度 4mm，重量 192g，正面配备一块 7 英寸 300 PPI Carta 1300 黑白墨水...",
+          "source": "IT之家",
+          "time": "Sat, 02 Jan 2027 03:18:39 GMT",
+          "hot": ""
+        },
+        {
+          "title": "2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、上汽 451 万辆、吉利 312 万辆（实时更新）",
           "url": "https://www.ithome.com/1/050/695.htm",
-          "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。上汽乘用车：2026 年全年销量超 123.9 万辆，累计同比增长近 40%。2026 年 MG 品牌全球累计销量突破 111 万辆。零跑汽车：超额达成年度百万目标，全球交付 1,...",
+          "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。比亚迪：2026 年全年销售 4605774 辆同比增长 0.073%，其中乘用车销售 4531885 辆，乘用车及皮卡海外销售 1852552 辆同比增长 76.5%。上汽集团：...",
           "source": "IT之家",
           "time": "Fri, 01 Jan 2027 01:32:06 GMT",
           "hot": ""
         },
         {
-          "title": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰",
-          "url": "https://www.ithome.com/1/050/731.htm",
-          "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）今天（1 月 1 日）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条“通往第一的清晰路径”。IT之家今天报道，SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识...",
+          "title": "已去世实况主大头照被 Twitch 改造为抽卡表情包引发争议，官方道歉下架",
+          "url": "https://www.ithome.com/1/050/885.htm",
+          "summary": "IT之家 1 月 2 日消息，经常观看 Twitch 直播的用户大多对「LUL」这一表情并不陌生。该表情以一张闭眼大笑的人脸为主体，源自已故游戏评论类 YouTube 博主 TotalBiscuit（本名 John Bain）。他于 2018 年因癌症去世。▲ 「LUL」表情近日，Twitch 却将他的面部形象改...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 04:02:43 GMT",
+          "time": "Sat, 02 Jan 2027 02:49:31 GMT",
           "hot": ""
         },
         {
-          "title": "鸿蒙智行 2026 年 12 月交付 38930 辆，全年交付 47.6 万辆",
-          "url": "https://www.ithome.com/1/050/730.htm",
-          "summary": "IT之家 1 月 1 日消息，鸿蒙智行今日官宣，2026 年 12 月交付 38,930 辆，全系成交均价近 42 万元，创年内新高；全年交付 47.6 万辆，累计交付达 167 万辆。IT之家从鸿蒙智行公告获悉，2026 年 12 月，鸿蒙智行各品牌迎来交付新进展：问界新 M7 上市两周交付突破 5,000 辆...",
+          "title": "小程序购物“维权难”？三部门印发合规经营指引，要求平台设置便捷投诉渠道",
+          "url": "https://www.ithome.com/1/050/884.htm",
+          "summary": "IT之家 1 月 2 日消息，今天（2 日）上午，据央视新闻报道，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》（以下简称《指引》），为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。《指引》根据《中华人民共和国电子商务法》《中华人民共和国消费者权益保护法》《网络交易监督...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 04:00:38 GMT",
+          "time": "Sat, 02 Jan 2027 02:48:25 GMT",
           "hot": ""
         },
         {
-          "title": "深蓝汽车 2026 年全球销量 347,583 辆，同比增长 4.34%",
-          "url": "https://www.ithome.com/1/050/729.htm",
-          "summary": "IT之家 1 月 1 日消息，深蓝汽车今天（1 日）上午公布了 2026 年 12 月及全年销量成绩单：2026 全球累计销量 347,583 辆同比增长 4.34%，同年 12 月全球销量 32,680 辆，连续四个月实现月销超 3 万辆。根据介绍，深蓝汽车 2026 年实现了第 100 万辆整车量产落地，金钟...",
+          "title": "上汽集团 2026 全年销售整车 451.3 万辆，新能源车、海外销量均创历史纪录",
+          "url": "https://www.ithome.com/1/050/883.htm",
+          "summary": "IT之家 1 月 2 日消息，上汽集团今日宣布，2026 年 12 月，上汽集团销售整车 49.6 万辆，同比增长近 25%，单月销量重回榜首。上汽集团称 2026 全年销售整车 451.3 万辆，同比实现正增长（IT之家注：2025 年为 450.7 万，以此计算同比增长 0.13%），自主品牌销量占比超过七成...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:59:09 GMT",
+          "time": "Sat, 02 Jan 2027 02:46:41 GMT",
           "hot": ""
         },
         {
-          "title": "be quiet! 钛金数字电源 Dark Power Pro 14 IO 国行上市：1600W 售 3799 元",
-          "url": "https://www.ithome.com/1/050/728.htm",
-          "summary": "IT之家 1 月 1 日消息，be quiet!（德商德静界）在 2026 年 8 月发布了旗舰电源 Dark Power Pro 14 IO。这一产品现已在国行渠道上市，1300W 款到手价 3,399 元、1600W 款到手价 3,799 元。Dark Power Pro 14 IO 采用全数字控制架构和全桥...",
+          "title": "继任天堂后，索尼集团旗下 5 家公司向美国政府提起诉讼，要求返还关税",
+          "url": "https://www.ithome.com/1/050/882.htm",
+          "summary": "IT之家 1 月 2 日消息，据外媒 kotaku 报道，索尼集团旗下包括索尼互动娱乐（SIE）在内的 5 家公司，于当地时间 2026 年 12 月 28 日向美国政府提起诉讼，要求尽快全额退还此前缴纳的关税，并支付相应利息。IT之家获悉，这起诉讼源于美国 2025 年 4 月公布的对等关税政策。当时，美国政府...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:58:07 GMT",
+          "time": "Sat, 02 Jan 2027 02:36:41 GMT",
           "hot": ""
         },
         {
-          "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
-          "url": "https://www.ithome.com/1/050/727.htm",
-          "summary": "IT之家 1 月 1 日消息，路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点，称网络安全成为新风口，Claude 母公司 Anthropic 有望成为这一趋势的...",
+          "title": "1985 年的 40MHz “386 处理器”成功跑起 WinXP，光是装系统就要 12 小时",
+          "url": "https://www.ithome.com/1/050/880.htm",
+          "summary": "IT之家 1 月 2 日消息，复古 Windows 爱好者 Bob Pony 于去年 12 月 19 日宣布，借助自制开源补丁 WINNT386，自己成功让 Windows XP 专业版 SP3 在诞生于 1985 年的 386 处理器上运行。此次测试借助老式 PC 硬件模拟器 86Box 完成，模拟的是一台搭载...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:48:51 GMT",
+          "time": "Sat, 02 Jan 2027 02:33:43 GMT",
           "hot": ""
         },
         {
-          "title": "大众安徽 2026 年 12 月全球交付 7002 辆，国内销量 3513 辆同比增长 74.4%",
-          "url": "https://www.ithome.com/1/050/726.htm",
-          "summary": "IT之家 1 月 1 日消息，大众安徽今日官宣，2026 年 12 月全球交付 7,002 辆。大众安徽 2026 年 12 月国内销量 3,513 辆年内最高，同比增长 74.4%，环比增长 33%；出口销量 3,489 辆。据IT之家 2026 广州车展报道，大众安徽 CEO 刘展术曾透露，2027 年 1 ...",
+          "title": "比亚迪乘用车 2026 年销量明细曝光：王朝元系列近 80 万辆，方程豹钛 7 超 29 万辆",
+          "url": "https://www.ithome.com/1/050/879.htm",
+          "summary": "IT之家 1 月 2 日消息，博主 @小迪快报 今日曝光了比亚迪乘用车 2026 年 12 月暨 2026 全年的销量明细，2026 年 12 月乘用车总销 477,129 辆，2026 全年乘用车累销 4,531,885 辆。IT之家附具体车型销量如下：王朝12 月总销 187,840 辆，全年累计 1,827...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:45:45 GMT",
+          "time": "Sat, 02 Jan 2027 02:29:03 GMT",
           "hot": ""
         },
         {
-          "title": "美国《超音速航空现代化法案》正式生效，离解禁陆上超音速民航飞行再近一步",
-          "url": "https://www.ithome.com/1/050/402.htm",
-          "summary": "IT之家 1 月 1 日消息，美国总统唐纳德 · 特朗普当地时间 2026 年 12 月 30 日签署了此前已在参众两院通过的《超音速航空现代化法案》。这使得其于 2025 年 6 月发布的行政命令正式成为具备效力的法律。根据这一法案，美国联邦航空管理局 (FAA) 需在 2 年内完成基于噪声影响的民航超音速飞行...",
+          "title": "九州风神 CG570 4F 海景房机箱上架：预装 4 把 ARGB 风扇、兼容 360mm 水冷，459 元",
+          "url": "https://www.ithome.com/1/050/878.htm",
+          "summary": "IT之家 1 月 2 日消息，九州风神现已在京东上架 CG570 4F 中塔海景房机箱，该产品采用电源侧置设计，使用立体风道，预装 4 把 ARGB 风扇，定价为 459 元。京东九州风神 CG570 4F 星空全景风道机箱 459 元直达链接该机箱尺寸为 430×235×409mm，采用前侧与左侧双面无立柱钢化...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:41:25 GMT",
+          "time": "Sat, 02 Jan 2027 02:17:20 GMT",
           "hot": ""
         },
         {
-          "title": "为汽车安全划红线，车门把手、辅助驾驶国标今起实施",
-          "url": "https://www.ithome.com/1/050/725.htm",
-          "summary": "IT之家 1 月 1 日消息，据新华社报道，2027 年 1 月 1 日起，《汽车车门把手安全技术要求》和《智能网联汽车组合驾驶辅助系统安全要求》两项强制性国家标准正式实施，分别从车门把手、组合驾驶辅助两方面给汽车安全划下硬杠杠。近年来，随着汽车电动化、智能化快速发展，“杠杆式”“电控弹出式”等隐藏式车门把手被广...",
+          "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+          "url": "https://www.ithome.com/1/050/877.htm",
+          "summary": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。此外，这款产品采用纯平背板，镜头无突起，官方宣称“不只拍照，更是 AI 视觉入口”。据介绍，魅族 AI 小方块的定位是“...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:38:16 GMT",
+          "time": "Sat, 02 Jan 2027 02:13:38 GMT",
           "hot": ""
         },
         {
-          "title": "比亚迪电子执行董事江向荣被刑事拘留",
-          "url": "https://www.ithome.com/1/050/724.htm",
-          "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告，公司执行董事江向荣已被公安机关刑事拘留，有关部门正在进行调查。比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行董事及相关董事委员会成员的所有行政及执行职务与权力，即时生效，直至另行通知...",
+          "title": "酷态科 CP25 电能块（单 C 线）发售：55W 功率，2C+1A 设计，20000mAh 售 179 元",
+          "url": "https://www.ithome.com/1/050/876.htm",
+          "summary": "IT之家 1 月 2 日消息，酷态科旗下 CP25 电能块（单 C 线）岩灰配色现已在京东发售，该产品内置 20000mAh 电芯，提供 55W 功率，采用 2C+1A 设计，定价为 179 元，月白配色后续发售。京东酷态科 CP25 电能块（单 C 线）179 元直达链接该产品延续酷态科家族式外观，整体造型圆润...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:32:02 GMT",
+          "time": "Sat, 02 Jan 2027 02:05:41 GMT",
           "hot": ""
         },
         {
-          "title": "盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地",
-          "url": "https://www.ithome.com/1/050/722.htm",
-          "summary": "IT之家 1 月 1 日消息，盖世小鸡 (GameSir) 官方昨日公布了将在 CES 2027 首次正式展出的模块化手柄控制器概念项目 Project Tarantula 2。这一产品预计要到 2028 年方能正式落地。Project Tarantula 2 整体采用白-黑-银 3 色基调。其左侧的 D-Pad...",
+          "title": "网购“低价折扣票”竟成电诈犯罪工具人，央视披露火车票洗钱大案、涉案金额达 4.5 亿元",
+          "url": "https://www.ithome.com/1/050/874.htm",
+          "summary": "IT之家 1 月 2 日消息，据央视社会与法昨日（1 日）报道，网上二手平台出现不少“低价折扣火车票”，比官方票价便宜几百上千元，不少网友心动下单，以为捡了实惠，实则已经掉进犯罪圈套。湖南衡阳郭女士的 12306 账号突然无法登录，触发风控、出现异地异常登录，账号里还有陌生人购票记录。IT之家从报道获悉，警方顺线...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:30:19 GMT",
+          "time": "Sat, 02 Jan 2027 01:58:05 GMT",
           "hot": ""
         },
         {
-          "title": "马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星",
-          "url": "https://www.ithome.com/1/050/721.htm",
-          "summary": "IT之家 1 月 1 日消息，美国联邦通信委员会（FCC）昨日（2026 年 12 月 31 日）发布公告，批准英伟达投资的 Starcloud 公司建设太空数据中心，最多运营 8.8 万颗算力卫星。IT之家查询公开资料，Starcloud 是 FCC 批准的第二个太空数据中心网络，首个获批企业为 SpaceX，...",
+          "title": "Steam 喜加一：策略游戏《犯罪现场清洁工：序章》下架前免费领",
+          "url": "https://www.ithome.com/1/050/873.htm",
+          "summary": "IT之家 1 月 2 日消息，波兰游戏开发商 President Studio 宣布，旗下游戏《犯罪现场清洁工：序章》（Crime Scene Cleaner：Prologue）即将从 Steam 商店下架，IT之家附游戏商品页（https://store.steampowered.com/app/2540100...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:28:06 GMT",
+          "time": "Sat, 02 Jan 2027 01:56:45 GMT",
           "hot": ""
         },
         {
-          "title": "长安启源 2026 年全球销量超 50 万辆，Q05 突破 25 万辆",
-          "url": "https://www.ithome.com/1/050/720.htm",
-          "summary": "IT之家 1 月 1 日消息，长安启源今日官宣，2026 年全球销量突破 50 万辆，达到 509,829 辆，AQ 系列同比增长 141%。长安启源 Q05 销量突破 25 万辆，Q06 上市后连续销量破万。IT之家从官方公告获悉，2026 年，长安启源 Q05 进入泰国、乌兹别克斯坦、印度尼西亚、哥伦比亚等市...",
+          "title": "2012 年开发至今：《上古卷轴 5》Skyblivion 大型游戏模组 3 月 20 日正式发布，用五代引擎重制四代体验",
+          "url": "https://www.ithome.com/1/050/872.htm",
+          "summary": "IT之家 1 月 2 日消息，历经十余年开发的知名《上古卷轴 5》大型模组项目 Skyblivion 终于确定将于 2027 年 3 月 20 日发布，官方同步公布了一段长达 30 分钟的全新介绍视频，详细展示项目进展、重制后的游戏世界以及任务系统等内容。IT之家获悉，Skyblivion 是一款针对《上古卷轴 ...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:24:27 GMT",
+          "time": "Sat, 02 Jan 2027 01:51:58 GMT",
           "hot": ""
         },
         {
-          "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
-          "url": "https://www.ithome.com/1/050/719.htm",
-          "summary": "IT之家 1 月 1 日消息，在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。这批手稿分为四组：39 篇数论、6 篇广义相对论、5 篇流体力学和 5 篇牛顿多体引力。其中最受关注...",
+          "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+          "url": "https://www.ithome.com/1/050/871.htm",
+          "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，英国《卫报》整理了一份术语表，收录了势力日益壮大的 AI 寡头们向公众灌输的“行话”，详细解释了 AI 时代流行的 40 个英语词汇的背后含义。IT之家汇总如下：智能体（Agent，名词）／具备智能体能力的（Agentic，形容词）一种只需很少人工干预就能完...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:09:32 GMT",
+          "time": "Sat, 02 Jan 2027 01:50:44 GMT",
           "hot": ""
         },
         {
-          "title": "东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%",
-          "url": "https://www.ithome.com/1/050/718.htm",
-          "summary": "IT之家 1 月 1 日消息，东风本田今日官宣，2026 年全系终端累计销量 220,378 辆；2026 年 12 月全系累计销量 19,851 辆，环比增长 49.8%。IT之家注意到，东风本田官方 2026 年 12 月 18 日发文披露，原岚图汽车董事长卢放出任东风本田董事长。据未来汽车 Daily 消息...",
+          "title": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取消无门槛置换补贴政策",
+          "url": "https://www.ithome.com/1/050/870.htm",
+          "summary": "IT之家 1 月 2 日消息，上汽 MG 今日宣布，MG 品牌全系车型自 2027 年 2 月 1 日起下定，将取消无门槛置换补贴政策，调整为常规置换补贴政策。IT之家从官方公告获悉，本次置换补贴政策调整是受到上游原材料及芯片、内存、电池等关键零部件价格上涨影响，2027 年 1 月 31 日前（含当日）完成定金...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:05:09 GMT",
+          "time": "Sat, 02 Jan 2027 01:37:45 GMT",
           "hot": ""
         },
         {
-          "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
-          "url": "https://www.ithome.com/1/050/716.htm",
-          "summary": "IT之家 1 月 1 日消息，Anthropic 工程负责人拉胡尔 · 帕蒂尔就旗下 Claude 系列 AI 产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。北京时间今天（1 日）上午，Anthropic 通过官方 X 账号发布了这份道歉声明。此时距离有关事件曝光已过去约一周...",
+          "title": "继格力、小米之后，美的宣布家用空调提供 10 年免费包修、整机配件人工全免",
+          "url": "https://www.ithome.com/1/050/868.htm",
+          "summary": "IT之家 1 月 2 日消息，美的官方昨日（1 日）宣布，2027 年 1 月 1 日起，美的空调服务全面升级，挂机、柜机、一拖二壁挂式家用空调 10 年免费包修。整机免费：内外机及管路等所有部件配件免费：原厂配件人工免费：上门费、远程费、维修人工费等2027 年 1 月 1 日起安装的“美的”品牌挂机、柜机、一...",
           "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 03:03:57 GMT",
-          "hot": ""
-        },
-        {
-          "title": "政府补贴 500 元：iPhone 18 Pro Max 手机新年 10999 → 10099 元直降 900 元",
-          "url": "https://www.ithome.com/1/050/715.htm",
-          "summary": "京东自营 iPhone 新品目前支持 500 元国补，叠加平台立减后，折后价格如下。部分机型一线地区可能稍贵 100 元，小伙伴们需按实付款为准哦：iPhone 18 Pro Max京东 iPhone 18 Pro Max 使用政府补贴 下单需签收激活 10999 → 10099 元领 300 元券iPhone ...",
-          "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 02:56:13 GMT",
-          "hot": ""
-        },
-        {
-          "title": "上汽乘用车 2026 年销量超 123.9 万辆同比增长近 40%，MG 中国大陆市场正式停产燃油车",
-          "url": "https://www.ithome.com/1/050/714.htm",
-          "summary": "IT之家 1 月 1 日消息，上汽乘用车今日官宣，2026 年全年销量超 123.9 万辆，累计同比增长近 40%。上汽乘用车 2026 年 12 月销量超 13.1 万辆，同比增长超 36%，连续 9 个月的月销量稳态破十万。上汽乘用车官方透露，12 月国内新能源渗透率达 99%，每卖出 100 辆，99 辆是...",
-          "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 02:52:02 GMT",
-          "hot": ""
-        },
-        {
-          "title": "特斯拉第三代“擎天柱”机器人年末王炸：全自主踢足球抬沙发，网友称“真实得像在骗人”",
-          "url": "https://www.ithome.com/1/050/713.htm",
-          "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间昨日（2026 年 12 月 31 日）发布视频，首次公开演示了第三代人形机器人 Optimus 实际运行画面。在官方推文中，特斯拉特别强调演示中所有动作，均由机器人依靠机载摄像头与本地 AI 算力自主完成，全...",
-          "source": "IT之家",
-          "time": "Fri, 01 Jan 2027 02:49:58 GMT",
+          "time": "Sat, 02 Jan 2027 01:23:20 GMT",
           "hot": ""
         },
         {
@@ -476,19 +476,19 @@
           "hot": ""
         },
         {
+          "title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+          "url": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "纯纯回旋镖#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "source": "爱范儿",
+          "time": "Thu, 31 Dec 2026 22:42:08 +0000",
+          "hot": ""
+        },
+        {
           "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
           "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
           "summary": "逃离数字，买回「麻烦」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
           "source": "爱范儿",
           "time": "Thu, 31 Dec 2026 11:20:30 +0000",
-          "hot": ""
-        },
-        {
-          "title": "荷兰拒绝 AI 眼镜",
-          "url": "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "一副好的智能眼镜，该让戴着它的人感到自在，也该让坐在他对面的人感到自在#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "source": "爱范儿",
-          "time": "Thu, 31 Dec 2026 11:10:08 +0000",
           "hot": ""
         }
       ]
@@ -998,33 +998,33 @@
           "hot": ""
         },
         {
-          "title": "克里夫·布斯的惊险再冒险（豆瓣 7.9）",
+          "title": "克里夫·布斯的惊险再冒险（豆瓣 8.0）",
           "url": "https://movie.douban.com/subject/37296243/",
-          "summary": "评分：7.9",
+          "summary": "评分：8.0",
           "source": "豆瓣电影",
           "time": "",
           "hot": ""
         },
         {
-          "title": "林冲：风雪山神庙（豆瓣 7.5）",
-          "url": "https://movie.douban.com/subject/37215145/",
-          "summary": "评分：7.5",
+          "title": "平行与垂直（豆瓣 6.8）",
+          "url": "https://movie.douban.com/subject/37316468/",
+          "summary": "评分：6.8",
           "source": "豆瓣电影",
           "time": "",
           "hot": ""
         },
         {
-          "title": "沙丘3（豆瓣 7.4）",
-          "url": "https://movie.douban.com/subject/36787273/",
-          "summary": "评分：7.4",
+          "title": "万物生灵：2026圣诞特别集（豆瓣 9.0）",
+          "url": "https://movie.douban.com/subject/37433949/",
+          "summary": "评分：9.0",
           "source": "豆瓣电影",
           "time": "",
           "hot": ""
         },
         {
-          "title": "戴高乐之战：我写下你的名字（豆瓣 7.7）",
-          "url": "https://movie.douban.com/subject/36801835/",
-          "summary": "评分：7.7",
+          "title": "狼人魔咒（豆瓣 7.0）",
+          "url": "https://movie.douban.com/subject/37212353/",
+          "summary": "评分：7.0",
           "source": "豆瓣电影",
           "time": "",
           "hot": ""
@@ -1049,6 +1049,14 @@
           "title": "夜店小子（豆瓣 7.7）",
           "url": "https://movie.douban.com/subject/37496381/",
           "summary": "评分：7.7",
+          "source": "豆瓣电影",
+          "time": "",
+          "hot": ""
+        },
+        {
+          "title": "暴雪（豆瓣 6.3）",
+          "url": "https://movie.douban.com/subject/36733269/",
+          "summary": "评分：6.3",
           "source": "豆瓣电影",
           "time": "",
           "hot": ""
@@ -1094,6 +1102,14 @@
           "hot": ""
         },
         {
+          "title": "突如其来（豆瓣 7.7）",
+          "url": "https://movie.douban.com/subject/37342630/",
+          "summary": "评分：7.7",
+          "source": "豆瓣电影",
+          "time": "",
+          "hot": ""
+        },
+        {
           "title": "戴高乐之战：淬炼时代（豆瓣 7.7）",
           "url": "https://movie.douban.com/subject/35524329/",
           "summary": "评分：7.7",
@@ -1110,9 +1126,17 @@
           "hot": ""
         },
         {
-          "title": "突如其来（豆瓣 7.7）",
-          "url": "https://movie.douban.com/subject/37342630/",
-          "summary": "评分：7.7",
+          "title": "鬼影战士（豆瓣 5.7）",
+          "url": "https://movie.douban.com/subject/37424603/",
+          "summary": "评分：5.7",
+          "source": "豆瓣电影",
+          "time": "",
+          "hot": ""
+        },
+        {
+          "title": "暗杀者们（豆瓣 7.8）",
+          "url": "https://movie.douban.com/subject/36733255/",
+          "summary": "评分：7.8",
           "source": "豆瓣电影",
           "time": "",
           "hot": ""
@@ -1126,17 +1150,9 @@
           "hot": ""
         },
         {
-          "title": "鬼影战士（豆瓣 5.7）",
-          "url": "https://movie.douban.com/subject/37424603/",
-          "summary": "评分：5.7",
-          "source": "豆瓣电影",
-          "time": "",
-          "hot": ""
-        },
-        {
-          "title": "愤怒的小鸟3（豆瓣 5.9）",
-          "url": "https://movie.douban.com/subject/35060143/",
-          "summary": "评分：5.9",
+          "title": "挖掘者（豆瓣 6.9）",
+          "url": "https://movie.douban.com/subject/36783248/",
+          "summary": "评分：6.9",
           "source": "豆瓣电影",
           "time": "",
           "hot": ""
@@ -1166,25 +1182,9 @@
           "hot": ""
         },
         {
-          "title": "挖掘者（豆瓣 6.9）",
-          "url": "https://movie.douban.com/subject/36783248/",
-          "summary": "评分：6.9",
-          "source": "豆瓣电影",
-          "time": "",
-          "hot": ""
-        },
-        {
           "title": "寒夜怪谈（豆瓣 6.4）",
           "url": "https://movie.douban.com/subject/37806058/",
           "summary": "评分：6.4",
-          "source": "豆瓣电影",
-          "time": "",
-          "hot": ""
-        },
-        {
-          "title": "我们不是什么（豆瓣 6.9）",
-          "url": "https://movie.douban.com/subject/37421915/",
-          "summary": "评分：6.9",
           "source": "豆瓣电影",
           "time": "",
           "hot": ""
